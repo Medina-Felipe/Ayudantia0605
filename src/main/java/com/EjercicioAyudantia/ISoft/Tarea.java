@@ -10,7 +10,7 @@ import lombok.NoArgsConstructor;
 @Builder
 
 public class Tarea {
-    private int id;
+    private Long id;
     private String titulo;
     private String prioridad;
     private String fechaLimite;
